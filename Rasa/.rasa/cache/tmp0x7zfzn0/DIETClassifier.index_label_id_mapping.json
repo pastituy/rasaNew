@@ -1,0 +1,23 @@
+{
+  "0": "affirm",
+  "1": "ask_about_foundation",
+  "2": "ask_chemotherapy",
+  "3": "ask_contact_psychologist",
+  "4": "ask_contact_social_worker",
+  "5": "ask_diagnosis",
+  "6": "ask_emotional_support",
+  "7": "ask_home_care",
+  "8": "ask_medication",
+  "9": "ask_nutrition",
+  "10": "ask_radiotherapy",
+  "11": "ask_services",
+  "12": "ask_treatments",
+  "13": "bot_challenge",
+  "14": "deny",
+  "15": "emergency_situation",
+  "16": "goodbye",
+  "17": "greet",
+  "18": "mood_great",
+  "19": "mood_unhappy",
+  "20": "out_of_scope"
+}

@@ -1,0 +1,64 @@
+version: "3.1"
+
+# Configuración para el idioma español
+language: es
+
+# Pipeline de procesamiento de lenguaje natural
+pipeline:
+  # Tokenización en español
+  - name: WhitespaceTokenizer
+  
+  # Expresiones regulares para patrones
+  - name: RegexFeaturizer
+  
+  # Vectorización de palabras
+  - name: LexicalSyntacticFeaturizer
+  
+  # Contador de características
+  - name: CountVectorsFeaturizer
+  
+  # Vectorización TF-IDF para n-gramas de caracteres
+  - name: CountVectorsFeaturizer
+    analyzer: char_wb
+    min_ngram: 1
+    max_ngram: 4
+  
+  # Clasificador de intents con DIET (Dual Intent Entity Transformer)
+  - name: DIETClassifier
+    epochs: 100
+    constrain_similarities: true
+  
+  # Mapeo de sinónimos de entidades
+  - name: EntitySynonymMapper
+  
+  # Selector de respuestas
+  - name: ResponseSelector
+    epochs: 100
+    constrain_similarities: true
+  
+  # Clasificador de fallback (cuando no se entiende)
+  - name: FallbackClassifier
+    threshold: 0.7
+    ambiguity_threshold: 0.1
+
+# Políticas de diálogo
+policies:
+  # Política de memorización (recuerda conversaciones exactas)
+  - name: MemoizationPolicy
+  
+  # Política basada en reglas
+  - name: RulePolicy
+  
+  # Política para intents inesperados
+  - name: UnexpecTEDIntentPolicy
+    max_history: 5
+    epochs: 100
+  
+  # Política principal basada en transformers (TED)
+  - name: TEDPolicy
+    max_history: 5
+    epochs: 100
+    constrain_similarities: true
+
+# ID del asistente
+assistant_id: fundacion_oncofeliz_chatbot

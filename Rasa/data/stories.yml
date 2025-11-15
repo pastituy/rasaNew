@@ -1,0 +1,397 @@
+version: "3.1"
+
+stories:
+
+# Historias simples (consultas directas)
+- story: saludo simple
+  steps:
+    - intent: saludar
+    - action: utter_saludar
+
+- story: despedida simple
+  steps:
+    - intent: despedirse
+    - action: utter_despedirse
+
+- story: consulta fundacion
+  steps:
+    - intent: preguntar_que_es_fundacion
+    - action: utter_que_es_fundacion
+
+- story: consulta direccion
+  steps:
+    - intent: preguntar_direccion
+    - action: utter_direccion
+
+- story: consulta ayuda
+  steps:
+    - intent: preguntar_ayuda
+    - action: utter_ayuda
+
+- story: consulta donacion
+  steps:
+    - intent: preguntar_como_donar
+    - action: utter_como_donar
+
+- story: consulta campanas
+  steps:
+    - intent: preguntar_campanas
+    - action: utter_campanas
+
+- story: consulta horarios
+  steps:
+    - intent: preguntar_horarios
+    - action: utter_horarios
+
+- story: consulta requisitos
+  steps:
+    - intent: preguntar_requisitos
+    - action: utter_requisitos
+
+- story: consulta voluntariado
+  steps:
+    - intent: preguntar_voluntariado
+    - action: utter_voluntariado
+
+- story: consulta contacto
+  steps:
+    - intent: preguntar_contacto
+    - action: utter_contacto
+
+- story: consulta historia
+  steps:
+    - intent: preguntar_historia
+    - action: utter_historia
+
+- story: consulta testimonios
+  steps:
+    - intent: preguntar_testimonios
+    - action: utter_testimonios
+
+- story: consulta redes sociales
+  steps:
+    - intent: preguntar_redes_sociales
+    - action: utter_redes_sociales
+
+- story: consulta beneficiarios
+  steps:
+    - intent: preguntar_beneficiarios
+    - action: utter_beneficiarios
+
+- story: tema fuera de alcance
+  steps:
+    - intent: fuera_de_tema
+    - action: utter_fuera_de_tema
+
+# Historias con saludo inicial
+- story: saludo y consulta fundacion
+  steps:
+    - intent: saludar
+    - action: utter_saludar
+    - intent: preguntar_que_es_fundacion
+    - action: utter_que_es_fundacion
+
+- story: saludo y consulta donacion
+  steps:
+    - intent: saludar
+    - action: utter_saludar
+    - intent: preguntar_como_donar
+    - action: utter_como_donar
+
+- story: saludo y consulta ubicacion
+  steps:
+    - intent: saludar
+    - action: utter_saludar
+    - intent: preguntar_direccion
+    - action: utter_direccion
+
+- story: saludo y consulta ayuda
+  steps:
+    - intent: saludar
+    - action: utter_saludar
+    - intent: preguntar_ayuda
+    - action: utter_ayuda
+
+- story: saludo y consulta voluntariado
+  steps:
+    - intent: saludar
+    - action: utter_saludar
+    - intent: preguntar_voluntariado
+    - action: utter_voluntariado
+
+- story: saludo y consulta contacto
+  steps:
+    - intent: saludar
+    - action: utter_saludar
+    - intent: preguntar_contacto
+    - action: utter_contacto
+
+# Historias con agradecimiento
+- story: consulta y agradecimiento
+  steps:
+    - intent: preguntar_que_es_fundacion
+    - action: utter_que_es_fundacion
+    - intent: agradecer
+    - action: utter_agradecer
+
+- story: donacion y agradecimiento
+  steps:
+    - intent: preguntar_como_donar
+    - action: utter_como_donar
+    - intent: agradecer
+    - action: utter_agradecer
+
+- story: info y agradecimiento con despedida
+  steps:
+    - intent: preguntar_ayuda
+    - action: utter_ayuda
+    - intent: agradecer
+    - action: utter_agradecer
+    - intent: despedirse
+    - action: utter_despedirse
+
+# Historias con confirmación
+- story: afirmar y mas info
+  steps:
+    - intent: preguntar_que_es_fundacion
+    - action: utter_que_es_fundacion
+    - intent: afirmar
+    - action: utter_afirmar
+
+- story: negar y otra consulta
+  steps:
+    - intent: preguntar_voluntariado
+    - action: utter_voluntariado
+    - intent: negar
+    - action: utter_negar
+
+# Historias de múltiples consultas
+- story: informacion completa sobre donacion
+  steps:
+    - intent: saludar
+    - action: utter_saludar
+    - intent: preguntar_que_es_fundacion
+    - action: utter_que_es_fundacion
+    - intent: preguntar_como_donar
+    - action: utter_como_donar
+    - intent: agradecer
+    - action: utter_agradecer
+    - intent: despedirse
+    - action: utter_despedirse
+
+- story: consulta ubicacion y horarios
+  steps:
+    - intent: saludar
+    - action: utter_saludar
+    - intent: preguntar_direccion
+    - action: utter_direccion
+    - intent: preguntar_horarios
+    - action: utter_horarios
+    - intent: agradecer
+    - action: utter_agradecer
+
+- story: informacion para ser voluntario
+  steps:
+    - intent: saludar
+    - action: utter_saludar
+    - intent: preguntar_voluntariado
+    - action: utter_voluntariado
+    - intent: preguntar_contacto
+    - action: utter_contacto
+    - intent: agradecer
+    - action: utter_agradecer
+
+- story: informacion para beneficiarios
+  steps:
+    - intent: preguntar_ayuda
+    - action: utter_ayuda
+    - intent: preguntar_requisitos
+    - action: utter_requisitos
+    - intent: preguntar_contacto
+    - action: utter_contacto
+
+- story: conocer la fundacion completo
+  steps:
+    - intent: saludar
+    - action: utter_saludar
+    - intent: preguntar_que_es_fundacion
+    - action: utter_que_es_fundacion
+    - intent: preguntar_historia
+    - action: utter_historia
+    - intent: preguntar_beneficiarios
+    - action: utter_beneficiarios
+    - intent: agradecer
+    - action: utter_agradecer
+
+- story: informacion sobre campanas y donacion
+  steps:
+    - intent: preguntar_campanas
+    - action: utter_campanas
+    - intent: afirmar
+    - action: utter_afirmar
+    - intent: preguntar_como_donar
+    - action: utter_como_donar
+    - intent: agradecer
+    - action: utter_agradecer
+
+- story: testimonios y voluntariado
+  steps:
+    - intent: preguntar_testimonios
+    - action: utter_testimonios
+    - intent: preguntar_voluntariado
+    - action: utter_voluntariado
+    - intent: afirmar
+    - action: utter_afirmar
+
+- story: redes sociales y contacto
+  steps:
+    - intent: preguntar_redes_sociales
+    - action: utter_redes_sociales
+    - intent: preguntar_contacto
+    - action: utter_contacto
+
+# Historias con tema fuera de alcance
+- story: fuera de tema y redireccion
+  steps:
+    - intent: fuera_de_tema
+    - action: utter_fuera_de_tema
+    - intent: preguntar_que_es_fundacion
+    - action: utter_que_es_fundacion
+
+- story: saludo fuera de tema y consulta valida
+  steps:
+    - intent: saludar
+    - action: utter_saludar
+    - intent: fuera_de_tema
+    - action: utter_fuera_de_tema
+    - intent: preguntar_como_donar
+    - action: utter_como_donar
+
+# Flujos de conversación realistas largos
+- story: usuario interesado en donar completo
+  steps:
+    - intent: saludar
+    - action: utter_saludar
+    - intent: preguntar_que_es_fundacion
+    - action: utter_que_es_fundacion
+    - intent: afirmar
+    - action: utter_afirmar
+    - intent: preguntar_ayuda
+    - action: utter_ayuda
+    - intent: preguntar_campanas
+    - action: utter_campanas
+    - intent: preguntar_como_donar
+    - action: utter_como_donar
+    - intent: agradecer
+    - action: utter_agradecer
+    - intent: despedirse
+    - action: utter_despedirse
+
+- story: familiar buscando ayuda
+  steps:
+    - intent: saludar
+    - action: utter_saludar
+    - intent: preguntar_ayuda
+    - action: utter_ayuda
+    - intent: afirmar
+    - action: utter_afirmar
+    - intent: preguntar_requisitos
+    - action: utter_requisitos
+    - intent: preguntar_direccion
+    - action: utter_direccion
+    - intent: preguntar_horarios
+    - action: utter_horarios
+    - intent: preguntar_contacto
+    - action: utter_contacto
+    - intent: agradecer
+    - action: utter_agradecer
+
+- story: persona interesada en voluntariado completo
+  steps:
+    - intent: saludar
+    - action: utter_saludar
+    - intent: preguntar_historia
+    - action: utter_historia
+    - intent: preguntar_testimonios
+    - action: utter_testimonios
+    - intent: preguntar_voluntariado
+    - action: utter_voluntariado
+    - intent: afirmar
+    - action: utter_afirmar
+    - intent: preguntar_contacto
+    - action: utter_contacto
+    - intent: agradecer
+    - action: utter_agradecer
+    - intent: despedirse
+    - action: utter_despedirse
+
+- story: consulta general informativa
+  steps:
+    - intent: saludar
+    - action: utter_saludar
+    - intent: preguntar_que_es_fundacion
+    - action: utter_que_es_fundacion
+    - intent: preguntar_beneficiarios
+    - action: utter_beneficiarios
+    - intent: preguntar_direccion
+    - action: utter_direccion
+    - intent: preguntar_redes_sociales
+    - action: utter_redes_sociales
+    - intent: agradecer
+    - action: utter_agradecer
+    - intent: despedirse
+    - action: utter_despedirse
+
+# Flujos con negación
+- story: no interesado pero pregunta otra cosa
+  steps:
+    - intent: preguntar_voluntariado
+    - action: utter_voluntariado
+    - intent: negar
+    - action: utter_negar
+    - intent: preguntar_como_donar
+    - action: utter_como_donar
+    - intent: afirmar
+    - action: utter_afirmar
+
+- story: correccion de consulta
+  steps:
+    - intent: preguntar_campanas
+    - action: utter_campanas
+    - intent: negar
+    - action: utter_negar
+    - intent: preguntar_como_donar
+    - action: utter_como_donar
+
+# Flujos cortos comunes
+- story: solo ubicacion y despedida
+  steps:
+    - intent: preguntar_direccion
+    - action: utter_direccion
+    - intent: agradecer
+    - action: utter_agradecer
+    - intent: despedirse
+    - action: utter_despedirse
+
+- story: solo contacto
+  steps:
+    - intent: preguntar_contacto
+    - action: utter_contacto
+    - intent: agradecer
+    - action: utter_agradecer
+
+- story: horarios y despedida
+  steps:
+    - intent: preguntar_horarios
+    - action: utter_horarios
+    - intent: despedirse
+    - action: utter_despedirse
+
+- story: saludo directo a donacion
+  steps:
+    - intent: saludar
+    - action: utter_saludar
+    - intent: preguntar_como_donar
+    - action: utter_como_donar
+    - intent: despedirse
+    - action: utter_despedirse

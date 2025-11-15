@@ -1,0 +1,128 @@
+version: "3.1"
+
+intents:
+  - saludar
+  - despedirse
+  - agradecer
+  - afirmar
+  - negar
+  - preguntar_que_es_fundacion
+  - preguntar_direccion
+  - preguntar_ayuda
+  - preguntar_como_donar
+  - preguntar_campanas
+  - preguntar_horarios
+  - preguntar_requisitos
+  - preguntar_voluntariado
+  - preguntar_contacto
+  - preguntar_historia
+  - preguntar_testimonios
+  - preguntar_redes_sociales
+  - preguntar_beneficiarios
+  - fuera_de_tema
+
+responses:
+  utter_saludar:
+    - text: "¡Hola! 👋 Soy el asistente virtual de la Fundación OncoFeliz. ¿En qué puedo ayudarte hoy?"
+    - text: "¡Bienvenido/a a la Fundación OncoFeliz! 💛 Estoy aquí para ayudarte. ¿Qué información necesitas?"
+    - text: "¡Hola! 😊 ¿Sobre qué tema de la Fundación OncoFeliz deseas saber?"
+
+  utter_despedirse:
+    - text: "Gracias por comunicarte con la Fundación OncoFeliz 💛. ¡Que tengas un excelente día!"
+    - text: "¡Hasta pronto! 👋 Gracias por tu interés en OncoFeliz. Juntos podemos hacer la diferencia."
+    - text: "Fue un placer ayudarte. ¡Que tengas un bonito día! 🌟"
+
+  utter_agradecer:
+    - text: "¡Con mucho gusto! 😊 Estoy aquí para ayudarte cuando lo necesites."
+    - text: "¡Es un placer ayudarte! 💛 ¿Hay algo más en lo que pueda asistirte?"
+    - text: "¡De nada! Estamos para servirte. ¿Necesitas algo más?"
+
+  utter_afirmar:
+    - text: "¡Perfecto! ¿En qué más puedo ayudarte? 😊"
+    - text: "¡Excelente! ¿Necesitas información adicional?"
+
+  utter_negar:
+    - text: "Entendido. Si cambias de opinión o necesitas algo más, estaré aquí para ayudarte 💛"
+    - text: "De acuerdo. ¿Hay algo más en lo que pueda asistirte?"
+
+  utter_que_es_fundacion:
+    - text: "La Fundación OncoFeliz es una organización sin fines de lucro que apoya a niños diagnosticados con cáncer en el Hospital Manuel Asencio Villarroel de Cochabamba, Bolivia 🇧🇴. Nuestra misión es brindar apoyo integral a los pequeños pacientes y sus familias durante su tratamiento oncológico, mejorando su calidad de vida a través de ayuda médica, emocional y económica."
+    - text: "OncoFeliz es una fundación dedicada a apoyar a niños con cáncer en Cochabamba. Brindamos ayuda médica, económica y emocional a los pequeños guerreros y sus familias en el Hospital Manuel Asencio Villarroel 💛"
+
+  utter_direccion:
+    - text: "Estamos ubicados en la Av. Aniceto Arce, Cochabamba, Bolivia 🇧🇴. Nos encontramos en las instalaciones del Hospital Manuel Asencio Villarroel."
+    - text: "Nuestra dirección es: Av. Aniceto Arce, Cochabamba, Bolivia. Trabajamos en el Hospital Manuel Asencio Villarroel 📍"
+
+  utter_ayuda:
+    - text: "La Fundación OncoFeliz brinda apoyo integral en tres áreas: \n\n💊 Ayuda Médica: Compra de medicamentos oncológicos y apoyo en tratamientos especializados.\n\n💛 Apoyo Emocional: Acompañamiento psicológico para niños y familias, más actividades recreativas.\n\n💰 Ayuda Económica: Apoyo para gastos de tratamiento, medicamentos y transporte."
+    - text: "Ofrecemos ayuda médica con medicamentos oncológicos, apoyo emocional con acompañamiento psicológico, y ayuda económica para tratamientos. Todo esto para niños con cáncer y sus familias 💛"
+
+  utter_como_donar:
+    - text: "Puedes donar de varias formas:\n\n1️⃣ En línea: Ingresa a nuestra página web y haz clic en 'Donar'\n\n2️⃣ Transferencia bancaria:\n🏦 Banco Nacional de Bolivia\n📋 Cuenta: 136478364763\n💳 A nombre de: Fundación OncoFeliz\n\n3️⃣ Donación en especie: Medicamentos, juguetes o alimentos\n\n📞 Contáctanos: +591 79397462\n📧 cbbe.jhoselindiana.cespedes.br@unifranz.edu.bo"
+    - text: "Hay tres formas de donar: 1) Desde nuestra web con el botón 'Donar', 2) Transferencia al Banco Nacional de Bolivia, cuenta 136478364763, 3) Donaciones en especie. ¡Cada aporte cuenta! 💛 Contacto: +591 79397462"
+
+  utter_campanas:
+    - text: "Organizamos diversas campañas durante el año:\n\n✨ Recaudación de fondos para medicamentos\n✨ Campaña 'Un regalo, una sonrisa' (donación de juguetes)\n✨ Actividades recreativas para niños hospitalizados\n✨ Eventos de concientización sobre cáncer infantil\n\nTodos con el objetivo de apoyar a nuestros pequeños guerreros 💛"
+    - text: "Nuestras campañas incluyen recaudación de fondos, donación de juguetes, actividades recreativas y eventos de concientización. Todo para brindar esperanza y apoyo a niños con cáncer 🌟"
+
+  utter_horarios:
+    - text: "Nuestros horarios de atención son:\n\n🕐 Lunes a Viernes: 8:00 AM - 5:00 PM\n🕐 Sábados: 9:00 AM - 1:00 PM\n🕐 Domingos y feriados: Cerrado\n\n⚠️ Para visitas programadas, te recomendamos contactarnos previamente al 📞 +591 79397462"
+    - text: "Atendemos de lunes a viernes de 8:00 AM a 5:00 PM, y sábados de 9:00 AM a 1:00 PM. Para agendar una visita, llámanos al +591 79397462 📞"
+
+  utter_requisitos:
+    - text: "Para recibir apoyo de la fundación se requiere:\n\n✅ Ser menor de 18 años\n✅ Diagnóstico de cáncer confirmado\n✅ Estar en tratamiento en el Hospital Manuel Asencio Villarroel\n✅ Situación de vulnerabilidad económica\n\nDocumentos: certificado médico, carnet de identidad, comprobante de domicilio e informe social. Más info: 📞 +591 79397462"
+    - text: "Los requisitos incluyen ser menor de 18 años con diagnóstico de cáncer, estar en tratamiento en el Hospital Villarroel y presentar vulnerabilidad económica. Contáctanos para más detalles al +591 79397462 📋"
+
+  utter_voluntariado:
+    - text: "¡Gracias por tu interés en ser voluntario! 🌟\n\nPuedes colaborar en:\n💛 Apoyo en actividades recreativas\n💛 Acompañamiento a niños hospitalizados\n💛 Ayuda en eventos y campañas\n💛 Apoyo administrativo\n💛 Difusión en redes sociales\n\nContáctanos:\n📞 +591 79397462\n📧 cbbe.jhoselindiana.cespedes.br@unifranz.edu.bo"
+    - text: "Hay muchas formas de ser voluntario: actividades recreativas, acompañamiento a niños, apoyo en eventos, tareas administrativas o difusión. ¡Tu tiempo puede alegrar el día de un niño! Contáctanos al +591 79397462 💛"
+
+  utter_contacto:
+    - text: "📞 Información de contacto:\n\n🏢 Fundación OncoFeliz\n📍 Av. Aniceto Arce, Cochabamba, Bolivia\n☎️ Teléfono: +591 79397462\n📧 Email: cbbe.jhoselindiana.cespedes.br@unifranz.edu.bo\n\n🕐 Lunes a Viernes: 8:00 AM - 5:00 PM\n🕐 Sábados: 9:00 AM - 1:00 PM"
+    - text: "Puedes contactarnos al teléfono +591 79397462 o por email a cbbe.jhoselindiana.cespedes.br@unifranz.edu.bo. Estamos en Av. Aniceto Arce, Cochabamba 📞📧"
+
+  utter_historia:
+    - text: "La Fundación OncoFeliz nació del compromiso de personas sensibilizadas por la situación de niños con cáncer y sus familias en Cochabamba. Trabajamos para brindar esperanza y apoyo a pequeños guerreros en el Hospital Manuel Asencio Villarroel. Nuestra misión es mejorar su calidad de vida a través de apoyo integral 💛"
+    - text: "Somos una fundación creada para apoyar a niños con cáncer en Cochabamba. Desde nuestros inicios trabajamos incansablemente brindando esperanza y acompañamiento a familias que luchan contra el cáncer infantil 🌟"
+
+  utter_testimonios:
+    - text: "💛 Historias que nos inspiran:\n\n'Gracias a OncoFeliz, mi hijo pudo continuar su tratamiento. No solo nos ayudaron con medicamentos, sino que nos dieron esperanza.' - María, mamá de Juanito\n\n'Los voluntarios hacen que mi estancia en el hospital sea menos triste. Me gusta cuando vienen a jugar conmigo.' - Sofía (9 años)"
+    - text: "Las familias nos comparten historias hermosas. Una mamá dijo: 'OncoFeliz nos dio esperanza en momentos difíciles'. Y los niños disfrutan mucho las actividades recreativas que organizamos 💛"
+
+  utter_redes_sociales:
+    - text: "📱 Síguenos en nuestras redes sociales:\n\n🔵 Facebook: @FundacionOncoFeliz\n📸 Instagram: @oncofeliz_bolivia\n🐦 Twitter: @OncoFeliz\n\n¡Comparte nuestras publicaciones para llegar a más personas! 💛"
+    - text: "Encuéntranos en Facebook, Instagram y Twitter como @FundacionOncoFeliz y @oncofeliz_bolivia. ¡Síguenos para estar al tanto de nuestras campañas! 📱"
+
+  utter_beneficiarios:
+    - text: "Apoyamos a niños de 0 a 18 años con diferentes tipos de cáncer: leucemia, linfomas, tumores sólidos y otros. Actualmente brindamos apoyo a más de 50 familias en Cochabamba 💛"
+    - text: "Nuestros beneficiarios son niños y adolescentes con cáncer del Hospital Villarroel. Apoyamos a más de 50 familias con tratamientos, medicamentos y acompañamiento emocional 🌟"
+
+  utter_fuera_de_tema:
+    - text: "Lo siento, solo puedo responder preguntas relacionadas con la Fundación OncoFeliz 💛. ¿En qué puedo ayudarte sobre nuestra fundación?"
+    - text: "Disculpa, no tengo información sobre ese tema. Mi especialidad es la Fundación OncoFeliz. ¿Puedo ayudarte con algo relacionado a nuestra organización? 💛"
+
+  utter_default:
+    - text: "No estoy seguro de haber entendido tu pregunta. ¿Podrías reformularla? Puedo ayudarte con información sobre OncoFeliz, donaciones, voluntariado, contacto y más 😊"
+    - text: "Disculpa, no entendí bien. ¿Podrías decirlo de otra forma? Estoy aquí para ayudarte con temas de la Fundación OncoFeliz 💛"
+
+actions:
+  - utter_saludar
+  - utter_despedirse
+  - utter_agradecer
+  - utter_afirmar
+  - utter_negar
+  - utter_que_es_fundacion
+  - utter_direccion
+  - utter_ayuda
+  - utter_como_donar
+  - utter_campanas
+  - utter_horarios
+  - utter_requisitos
+  - utter_voluntariado
+  - utter_contacto
+  - utter_historia
+  - utter_testimonios
+  - utter_redes_sociales
+  - utter_beneficiarios
+  - utter_fuera_de_tema
+  - utter_default

@@ -1,0 +1,82 @@
+{
+  "type": "IntentMaxHistoryTrackerFeaturizer",
+  "state_featurizer": {
+    "action_texts": [],
+    "entity_tag_specs": [],
+    "feature_states": {
+      "intent": {
+        "affirm": 0,
+        "ask_about_foundation": 1,
+        "ask_chemotherapy": 2,
+        "ask_contact_psychologist": 3,
+        "ask_contact_social_worker": 4,
+        "ask_diagnosis": 5,
+        "ask_emotional_support": 6,
+        "ask_home_care": 7,
+        "ask_medication": 8,
+        "ask_nutrition": 9,
+        "ask_radiotherapy": 10,
+        "ask_services": 11,
+        "ask_treatments": 12,
+        "back": 13,
+        "bot_challenge": 14,
+        "deny": 15,
+        "emergency_situation": 16,
+        "goodbye": 17,
+        "greet": 18,
+        "mood_great": 19,
+        "mood_unhappy": 20,
+        "nlu_fallback": 21,
+        "out_of_scope": 22,
+        "restart": 23,
+        "session_start": 24
+      },
+      "action_name": {
+        "action_listen": 0,
+        "action_restart": 1,
+        "action_session_start": 2,
+        "action_default_fallback": 3,
+        "action_deactivate_loop": 4,
+        "action_revert_fallback_events": 5,
+        "action_default_ask_affirmation": 6,
+        "action_default_ask_rephrase": 7,
+        "action_two_stage_fallback": 8,
+        "action_unlikely_intent": 9,
+        "action_back": 10,
+        "...": 11,
+        "action_extract_slots": 12,
+        "utter_greet": 13,
+        "utter_goodbye": 14,
+        "utter_iamabot": 15,
+        "utter_treatments_info": 16,
+        "utter_chemotherapy_info": 17,
+        "utter_radiotherapy_info": 18,
+        "utter_emotional_support": 19,
+        "utter_nutrition_info": 20,
+        "utter_home_care": 21,
+        "utter_contact_psychologist": 22,
+        "utter_contact_social_worker": 23,
+        "utter_about_foundation": 24,
+        "utter_services": 25,
+        "utter_out_of_scope": 26,
+        "utter_emergency_redirect": 27,
+        "utter_no_medical_diagnosis": 28,
+        "utter_no_medication_advice": 29,
+        "utter_ask_rephrase": 30,
+        "utter_mood_great": 31,
+        "utter_mood_unhappy": 32
+      },
+      "entities": {
+        "contact_type": 0,
+        "emotion_type": 1,
+        "treatment_type": 2
+      },
+      "slots": {
+        "requested_contact_0": 0
+      },
+      "active_loop": {}
+    }
+  },
+  "remove_duplicates": true,
+  "max_history": 5
+}

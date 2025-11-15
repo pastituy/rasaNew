@@ -1,0 +1,45 @@
+version: "3.1"
+
+rules:
+
+# Regla para saludar siempre
+- rule: Saludar al usuario
+  steps:
+  - intent: saludar
+  - action: utter_saludar
+
+# Regla para despedirse siempre
+- rule: Despedirse del usuario
+  steps:
+  - intent: despedirse
+  - action: utter_despedirse
+
+# Regla para agradecer
+- rule: Responder al agradecimiento
+  steps:
+  - intent: agradecer
+  - action: utter_agradecer
+
+# Regla para afirmaciones
+- rule: Responder a afirmaciones
+  steps:
+  - intent: afirmar
+  - action: utter_afirmar
+
+# Regla para negaciones
+- rule: Responder a negaciones
+  steps:
+  - intent: negar
+  - action: utter_negar
+
+# Regla para temas fuera de alcance
+- rule: Manejar temas fuera de alcance
+  steps:
+  - intent: fuera_de_tema
+  - action: utter_fuera_de_tema
+
+# Regla de fallback cuando no entiende
+- rule: Respuesta por defecto
+  steps:
+  - intent: nlu_fallback
+  - action: utter_default

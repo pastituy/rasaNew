@@ -1,0 +1,514 @@
+version: "3.1"
+
+nlu:
+- intent: saludar
+  examples: |
+    - hola
+    - buenos días
+    - buenas tardes
+    - buenas noches
+    - qué tal
+    - hola, cómo están
+    - hey
+    - saludos
+    - hola buenas
+    - un saludo
+    - hola amigo
+    - hola que tal
+    - buenas
+    - muy buenas
+    - hola buenos días
+    - hola buenas tardes
+    - que tal como estas
+    - holi
+    - holaa
+    - ola
+    - q tal
+    - buenos dias
+    - bn dias
+    - buenas tardes como esta
+    - hola como esta usted
+    - hola quiero información
+    - hola necesito ayuda
+    - hola me pueden ayudar
+    - permiso buenas tardes
+    - hola estoy buscando información
+
+- intent: despedirse
+  examples: |
+    - adiós
+    - hasta luego
+    - gracias, eso era todo
+    - chao
+    - nos vemos
+    - hasta pronto
+    - bye
+    - hasta la próxima
+    - me despido
+    - muchas gracias adiós
+    - eso es todo gracias
+    - ya está, gracias
+    - gracias ya tengo la info
+    - chau gracias
+    - nos vemos luego
+    - hasta otra
+    - ok hasta luego
+    - listo gracias
+    - ya muchas gracias
+    - hasta lueguito
+    - chaucito
+    - me retiro gracias
+
+- intent: agradecer
+  examples: |
+    - gracias
+    - muchas gracias
+    - te lo agradezco
+    - agradezco tu ayuda
+    - muy amable gracias
+    - mil gracias
+    - gracias por la información
+    - gracias por tu tiempo
+    - ok gracias
+    - vale gracias
+    - super gracias
+    - excelente gracias
+    - perfecto gracias
+    - genial gracias
+    - gracias por todo
+    - muchas gracias por la info
+    - te agradezco
+    - agradecido
+    - muy agradecido
+    - gracias de verdad
+
+- intent: afirmar
+  examples: |
+    - sí
+    - si
+    - claro
+    - por supuesto
+    - exacto
+    - correcto
+    - está bien
+    - ok
+    - vale
+    - de acuerdo
+    - si por favor
+    - si claro
+    - sí gracias
+    - sí quiero
+    - sí me interesa
+    - eso mismo
+    - así es
+    - afirmativo
+    - confirmo
+    - si si
+    - see
+    - sep
+    - simón
+    - sale
+    - dale
+
+- intent: negar
+  examples: |
+    - no
+    - no gracias
+    - no por ahora
+    - ahora no
+    - tal vez después
+    - en otro momento
+    - no me interesa
+    - no necesito eso
+    - eso no
+    - negativo
+    - no es lo que busco
+    - no es eso
+    - no gracias ya tengo
+    - no por el momento
+    - mejor no
+    - no quiero
+    - no necesito
+    - nop
+    - nope
+    - nel
+    - nanai
+
+- intent: preguntar_que_es_fundacion
+  examples: |
+    - qué es la fundación oncofeliz
+    - de qué trata oncofeliz
+    - cuál es la labor de la fundación
+    - qué hace oncofeliz
+    - qué tipo de organización es oncofeliz
+    - me puede explicar qué es oncofeliz
+    - información sobre la fundación
+    - cuéntame sobre oncofeliz
+    - qué es esto de oncofeliz
+    - para qué es la fundación
+    - cuál es el propósito de oncofeliz
+    - a qué se dedica la fundación
+    - qué es oncofeliz exactamente
+    - me gustaría saber sobre la fundación
+    - información de la fundación oncofeliz
+    - quiero saber qué es oncofeliz
+    - explícame sobre oncofeliz
+    - que hace la fundacion
+    - cual es su mision
+    - de que se trata
+    - que tipo de fundacion es
+    - cuentame de oncofeliz
+    - necesito info de la fundacion
+    - quiero conocer la fundación
+    - háblame de oncofeliz
+    - qué hacen en oncofeliz
+    - cuál es su trabajo
+    - en qué consiste oncofeliz
+    - qué labor realizan
+
+- intent: preguntar_direccion
+  examples: |
+    - dónde queda la fundación
+    - cuál es la dirección
+    - dónde están ubicados
+    - en qué lugar se encuentra oncofeliz
+    - cómo puedo llegar a la fundación
+    - dónde los puedo encontrar
+    - cuál es su ubicación
+    - dónde está la fundación oncofeliz
+    - me das la dirección
+    - en qué dirección están
+    - donde estan
+    - donde se encuentran
+    - donde quedan
+    - ubicacion de la fundacion
+    - como llegar
+    - en que parte de cochabamba estan
+    - en que zona estan
+    - cual es su direccion exacta
+    - donde puedo ir
+    - donde ir a la fundacion
+    - en que calle estan
+    - cual es la ubicacion
+    - me puede dar la direccion
+    - necesito la direccion
+    - donde se ubican
+    - en que lugar estan
+    - cual es el lugar
+    - donde quedan ubicados
+
+- intent: preguntar_ayuda
+  examples: |
+    - qué tipo de ayuda ofrecen
+    - cómo ayudan a los niños
+    - qué beneficios da la fundación
+    - qué apoyo brindan
+    - cómo ayudan a los pacientes
+    - en qué ayudan
+    - qué hacen por los niños
+    - cómo apoyan a las familias
+    - qué servicios prestan
+    - cuál es la ayuda que dan
+    - que ayuda brindan
+    - como apoyan
+    - que tipo de apoyo dan
+    - en que consiste su ayuda
+    - que beneficios tienen los niños
+    - que pueden hacer por los niños
+    - como ayudan a los pacientes con cancer
+    - que hacen por las familias
+    - de que manera ayudan
+    - cual es su ayuda
+    - que asistencia prestan
+    - como colaboran
+    - que ofrece la fundacion
+    - necesito saber que ayuda dan
+    - quiero saber como ayudan
+    - explícame la ayuda que brindan
+    - qué tipo de apoyo ofrecen a los niños
+    - cómo benefician a los pacientes
+    - qué servicios tienen para niños con cáncer
+
+- intent: preguntar_como_donar
+  examples: |
+    - cómo puedo donar
+    - cómo hacer una donación
+    - qué opciones hay para donar
+    - puedo donar por transferencia
+    - quiero hacer una donación
+    - quiero donar
+    - como dono
+    - donde puedo donar
+    - formas de donar
+    - quiero ayudar con una donacion
+    - me gustaría donar
+    - quisiera colaborar
+    - como colaboro
+    - quiero colaborar con la fundacion
+    - cuales son las formas de donar
+    - puedo hacer una donacion
+    - acepta donaciones
+    - como hago para donar
+    - necesito info para donar
+    - quiero apoyar con dinero
+    - puedo transferir dinero
+    - aceptan transferencias
+    - tienen cuenta bancaria
+    - numero de cuenta para donar
+    - como contribuir
+    - quiero aportar
+    - deseo hacer un aporte
+    - me gustaria aportar
+    - puedo donar medicamentos
+    - acepta donaciones en especie
+    - que puedo donar
+    - como ayudar economicamente
+    - quiero dar una donacion
+    - info sobre donaciones
+
+- intent: preguntar_campanas
+  examples: |
+    - qué campañas están haciendo
+    - tienen alguna campaña activa
+    - qué tipo de campañas realiza oncofeliz
+    - qué proyectos apoyan
+    - cómo son sus campañas
+    - cuales son sus campañas
+    - que campañas tienen
+    - hay campañas en curso
+    - campañas actuales
+    - que actividades organizan
+    - que eventos hacen
+    - tienen eventos
+    - que proyectos tienen
+    - en que campañas puedo participar
+    - cuéntame de las campañas
+    - información sobre campañas
+    - que campañas estan realizando
+    - hay alguna campaña ahora
+    - que eventos realizan
+    - organizan eventos
+    - que tipo de eventos hacen
+    - puedo participar en alguna campaña
+    - como participar en campañas
+    - cuales son sus actividades
+    - que hacen en las campañas
+    - info de campañas
+
+- intent: preguntar_horarios
+  examples: |
+    - cuál es el horario de atención
+    - a qué hora atienden
+    - qué horarios tienen
+    - en qué horario están abiertos
+    - cuándo puedo ir
+    - horarios de atencion
+    - que horario tienen
+    - a que horas estan abiertos
+    - cuando atienden
+    - hasta que hora atienden
+    - desde que hora abren
+    - hora de atencion
+    - horario de la fundacion
+    - cuales son los horarios
+    - a que hora puedo ir
+    - atienden los sabados
+    - atienden domingos
+    - cuando puedo visitarlos
+    - en que horario trabajan
+    - que dias atienden
+    - horario de trabajo
+    - cuando puedo acercarme
+    - en que horarios funcionan
+
+- intent: preguntar_requisitos
+  examples: |
+    - qué requisitos necesito
+    - cuáles son los requisitos para recibir ayuda
+    - qué documentos necesito
+    - cómo puedo ser beneficiario
+    - requisitos para pedir ayuda
+    - que se necesita para recibir apoyo
+    - cuales son los requisitos
+    - que documentos piden
+    - como solicitar ayuda
+    - que necesito para ser beneficiario
+    - requisitos para la fundacion
+    - como aplicar para recibir ayuda
+    - que papeles necesito
+    - documentos requeridos
+    - que piden para dar ayuda
+    - condiciones para recibir apoyo
+    - quien puede ser beneficiario
+    - mi hijo puede recibir ayuda
+    - requisitos para niños con cancer
+    - que se necesita para pedir apoyo
+    - como pedir ayuda a la fundacion
+    - necesito saber los requisitos
+    - que debo presentar
+    - como acceder a la ayuda
+
+- intent: preguntar_voluntariado
+  examples: |
+    - cómo puedo ser voluntario
+    - quiero ser voluntario
+    - puedo ayudar como voluntario
+    - información sobre voluntariado
+    - como colaborar como voluntario
+    - quiero ayudar
+    - como puedo colaborar
+    - necesitan voluntarios
+    - puedo ofrecer mi tiempo
+    - quiero trabajar como voluntario
+    - me gustaria ser voluntario
+    - info de voluntariado
+    - como hago para ser voluntario
+    - que necesito para ser voluntario
+    - aceptan voluntarios
+    - puedo dar mi tiempo
+    - quiero apoyar como voluntario
+    - necesito info del voluntariado
+    - en que puedo ayudar
+    - como ofrecerme de voluntario
+    - quiero donar mi tiempo
+    - puedo colaborar con mi trabajo
+    - necesitan ayuda de voluntarios
+    - como inscribirme de voluntario
+    - requisitos para voluntariado
+
+- intent: preguntar_contacto
+  examples: |
+    - cuál es su número de teléfono
+    - cómo puedo contactarlos
+    - información de contacto
+    - me dan un número de teléfono
+    - cómo comunicarme con ustedes
+    - tienen whatsapp
+    - cual es su email
+    - correo electronico
+    - numero de telefono
+    - como contactarme
+    - telefono de la fundacion
+    - como llamarlos
+    - datos de contacto
+    - celular de contacto
+    - email de oncofeliz
+    - correo de la fundacion
+    - tengan un numero
+    - un contacto
+    - como escribirles
+    - tienen correo
+    - pagina web
+    - redes sociales
+    - donde encontrarlos
+    - como comunicarme con la fundacion
+    - necesito un contacto
+    - dame tu numero
+
+- intent: preguntar_historia
+  examples: |
+    - cuál es la historia de la fundación
+    - cómo nació oncofeliz
+    - cuándo se fundó
+    - quién creó la fundación
+    - historia de oncofeliz
+    - como surgio la fundacion
+    - cuando empezo oncofeliz
+    - desde cuando existe
+    - quien fundo oncofeliz
+    - cuentame la historia
+    - como inicio la fundacion
+    - origen de oncofeliz
+    - desde hace cuanto existe
+    - como se creo
+    - cuando nacio la fundacion
+    - quienes la crearon
+    - que edad tiene la fundacion
+    - cuanto tiempo tiene oncofeliz
+
+- intent: preguntar_testimonios
+  examples: |
+    - tienen testimonios
+    - historias de éxito
+    - casos de niños ayudados
+    - experiencias de beneficiarios
+    - pueden compartir alguna historia
+    - historias de la fundacion
+    - casos reales
+    - quiero conocer testimonios
+    - han ayudado a alguien
+    - cuentame alguna historia
+    - experiencias de familias
+    - relatos de beneficiarios
+    - tienen historias para compartir
+    - a quienes han ayudado
+    - ejemplos de su trabajo
+    - casos de exito
+    - historias inspiradoras
+
+- intent: preguntar_redes_sociales
+  examples: |
+    - tienen facebook
+    - están en redes sociales
+    - cuál es su instagram
+    - tienen twitter
+    - redes sociales de la fundación
+    - donde los sigo
+    - usuario de instagram
+    - pagina de facebook
+    - como los encuentro en redes
+    - usuario en redes
+    - tienen perfil en facebook
+    - cual es su facebook
+    - tienen instagram
+    - como los busco en redes
+    - en que redes estan
+    - redes de oncofeliz
+
+- intent: preguntar_beneficiarios
+  examples: |
+    - quiénes son los beneficiarios
+    - a quiénes ayudan
+    - qué niños reciben ayuda
+    - cuántos niños apoyan
+    - quienes reciben apoyo
+    - cuantas familias ayudan
+    - a que pacientes ayudan
+    - que tipo de cancer atienden
+    - cuantos beneficiarios tienen
+    - edades de los niños
+    - a quien va dirigida la ayuda
+    - quienes pueden ser beneficiarios
+    - cuantos niños tienen
+    - que pacientes reciben apoyo
+    - a cuantos niños ayudan
+
+- intent: fuera_de_tema
+  examples: |
+    - cuál es la capital de Francia
+    - qué hora es
+    - cuántos años tienes
+    - quién eres
+    - háblame de fútbol
+    - dime un chiste
+    - que tiempo hace
+    - como esta el clima
+    - quien gano el mundial
+    - que dia es hoy
+    - cuentame un chiste
+    - sabes bailar
+    - te gusta el chocolate
+    - cual es tu color favorito
+    - tienes familia
+    - donde vives
+    - que edad tienes
+    - eres humano
+    - eres robot
+    - me ayudas con mi tarea
+    - resuelve este problema
+    - hablas ingles
+    - como te llamas
+    - cual es tu nombre
+    - tienes novia
+    - te gustan los gatos
+    - que opinas de la politica

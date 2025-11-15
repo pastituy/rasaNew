@@ -1,0 +1,6 @@
+{
+  "rule_only_slots": [
+    "requested_contact"
+  ],
+  "rule_only_loops": []
+}
